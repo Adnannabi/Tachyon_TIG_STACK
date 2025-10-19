@@ -5,7 +5,7 @@
 
 ```bash
 docker-compose up -d influxdb3-core
-docker-compose exec influxdb3-core influxdb3 create token --admin
+docker exec influxdb3-core influxdb3 create token --admin
 ````
 
 Copy the generated token.
