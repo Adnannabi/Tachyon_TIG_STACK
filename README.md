@@ -36,10 +36,6 @@ In Grafana, go to **Settings > Data Sources > Add data source** and fill in:
 
 * **Type**: InfluxDB
 * **Language**: SQL
-* **URL**:
-
-  * `http://influxdb3-core:8181` for InfluxDB 3 Core
-  * `http://influxdb3-enterprise:8181` for InfluxDB 3 Enterprise
 * **Database**: Use the value of `INFLUXDB_BUCKET` from your `.env` file
 * **Token**: Use the value of `INFLUXDB_TOKEN` from your `.env` file
 * Enable **Insecure Connection**
